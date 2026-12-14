@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schalte Mathe frei · Skillbaum Mathe-Abitur Hamburg</title>
+<link rel="icon" href="/fuchs-logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <img src="/fuchs-logo.png" alt="Fuchs-Logo von Mister G" width="260" height="260">
+    <div>
+    <div class="kicker">Skillbaum Mathe-Abitur Hamburg</div>
+    <h1>Schalte<br>Mathe frei.</h1>
+    <p>31 Themen, ein Netz: Sieh, was du schon draufhast und was als Nächstes kommt.</p>
+  </div>
+  </header>
+
+
+  
+
+  
+
+  <section class="world tree">
+    <div><h2>Dein Netz</h2><p class="legend"><span class="b">Basis</span><span class="a">Analysis</span><span class="s">Stochastik</span><span class="l">Geometrie</span></p>
+      <p id="info" aria-live="polite">Dreh das Netz und tippe auf einen Punkt.</p>
+      <a class="go" href="https://ichwillzocken.com/mathethemen/">Skillbaum starten →</a></div>
+    <div class="view"><svg id="fallback" viewBox="0 0 200 140" aria-hidden="true">
+      <path d="M100 30V55M35 80V55H165V80M100 55V80M35 100V120M165 100V120"/>
+      <rect x="80" y="10" width="40" height="20"/><rect x="15" y="80" width="40" height="20"/><rect x="80" y="80" width="40" height="20"/><rect x="145" y="80" width="40" height="20"/><rect x="25" y="120" width="20" height="14"/><rect x="155" y="120" width="20" height="14"/>
+    </svg><canvas id="net" aria-label="Drehbares Netz der Mathe-Themen" hidden></canvas></div>
+  </section>
+
+  <ol class="steps">
+    <li><strong>Thema antippen</strong>Du siehst, was du vorher können musst und was darauf aufbaut.</li>
+    <li><strong>Ehrlich einschätzen</strong>Unsicher, geht so oder sicher. Dein Netz füllt sich.</li>
+    <li><strong>Nächste Mission</strong>Der Skillbaum zeigt dir, womit es weitergeht.</li>
+  </ol>
+
+  <h2 class="side-title">Außerdem ausprobieren</h2>
+  <div class="side">
+  <section class="world lab">
+    <div><div class="kicker">MaLa – Das Mathematik Labor</div><h2>Lass den Zufall los</h2><p>Interaktive Modelle und Experimente zu Daten und Zufall. Klasse 9 und 10 folgen demnächst.</p>
+      <a class="go" href="https://ichwillzocken.com/bildung/jahrgang/Jg56.html">Klasse 5 &amp; 6</a>
+      <a class="go" href="https://ichwillzocken.com/bildung/jahrgang/Jg78.html">Klasse 7 &amp; 8</a>
+      <a class="go" href="https://ichwillzocken.com/bildung/index.html">Ins Labor</a></div>
+    <div class="play">
+      <canvas id="galton" width="240" height="220" aria-label="Kleines Galtonbrett"></canvas>
+      <button id="drop" type="button">20 Kugeln fallen lassen</button>
+      <p id="balls" aria-live="polite">Wo landen die meisten?</p>
+    </div>
+  </section>
+
+  <section class="world paradox">
+    <div><div class="kicker">PARADOX</div><h2>Dein Bauch lügt</h2><p>Wenn das Bauchgefühl danebenliegt: Monty Hall, Spielerfehlschluss, Bayes und das Geburtstagsparadoxon.</p>
+      <a class="go" href="https://ichwillzocken.com/paradox/index.html">Zu den Paradoxa</a></div>
+    <div class="play">
+      <p id="monty" aria-live="polite">Hinter einer Tür ist ein Gewinn. Wähle eine.</p>
+      <div class="doors"><button type="button">1</button><button type="button">2</button><button type="button">3</button></div>
+      <p id="score"></p>
+      <button id="again" type="button" style="visibility:hidden">Neue Runde</button>
+    </div>
+  </section>
+  </div>
+</main>
+
+<dialog id="pop" class="quiz" aria-labelledby="q">
+    <div class="kicker">Bauchgefühl-Check</div>
+    <h2 id="q"></h2>
+    <div id="opts"></div>
+    <p id="why" aria-live="polite"></p>
+    <button id="close" type="button">Weiter zum Skillbaum</button>
+    <a class="more" href="https://ichwillzocken.com/paradox/index.html">Mehr davon im PARADOX →</a>
+</dialog>
+
+<nav class="footer-nav">
+    <div class="nav-links">
+        <a href="https://ichwillzocken.com/support" class="nav-link">Support</a>
+        <a href="https://ichwillzocken.com/dev" class="nav-link">Developer</a>
+        <a href="https://ichwillzocken.com/docs/Impressum" class="nav-link">Impressum / Datenschutz</a>
+    </div>
+    <footer><span class="led"></span> Lernstand nur lokal in diesem Browser · © 2026 MISTER G</footer>
+</nav>
+<script src="script.js"></script>
+</body>
+</html>
