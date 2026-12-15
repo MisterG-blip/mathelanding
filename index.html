@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Schalte Mathe frei · Skillbaum Mathe-Abitur Hamburg</title>
+<title>Mathmatics von Mister G und nach Hamburger Bildungsplan</title>
 <link rel="icon" href="/fuchs-logo.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -12,9 +12,9 @@
   <header>
     <img src="/fuchs-logo.png" alt="Fuchs-Logo von Mister G" width="260" height="260">
     <div>
-    <div class="kicker">Skillbaum Mathe-Abitur Hamburg</div>
-    <h1>Schalte<br>Mathe frei.</h1>
-    <p>31 Themen, ein Netz: Sieh, was du schon draufhast und was als Nächstes kommt.</p>
+    <div class="kicker">Mathmatics von Mister G und nach Hamburger Bildungsplan</div>
+    <h1>Mathe für Hamburger und Zugezogene<br>Nach Bildungplan und mit Erfahrung</h1>
+    <p>1 Welt um lernen zu organisieren, 1 Welt um zu lernen und auszuprobieren, 1 Welt um sich zu wundern.</p>
   </div>
   </header>
 
@@ -24,8 +24,8 @@
   
 
   <section class="world tree">
-    <div><h2>Dein Netz</h2><p class="legend"><span class="b">Basis</span><span class="a">Analysis</span><span class="s">Stochastik</span><span class="l">Geometrie</span></p>
-      <p id="info" aria-live="polite">Dreh das Netz und tippe auf einen Punkt.</p>
+    <div><h2>Dein Skillbaum für die Oberstufe</h2><p class="legend"><span class="b">Basis</span><span class="a">Analysis</span><span class="s">Stochastik</span><span class="l">Geometrie</span></p>
+      <p id="info" aria-live="polite">Verfolge deinen fortschritt</p>
       <a class="go" href="https://ichwillzocken.com/mathethemen/">Skillbaum starten →</a></div>
     <div class="view"><svg id="fallback" viewBox="0 0 200 140" aria-hidden="true">
       <path d="M100 30V55M35 80V55H165V80M100 55V80M35 100V120M165 100V120"/>
@@ -34,19 +34,21 @@
   </section>
 
   <ol class="steps">
-    <li><strong>Thema antippen</strong>Du siehst, was du vorher können musst und was darauf aufbaut.</li>
-    <li><strong>Ehrlich einschätzen</strong>Unsicher, geht so oder sicher. Dein Netz füllt sich.</li>
-    <li><strong>Nächste Mission</strong>Der Skillbaum zeigt dir, womit es weitergeht.</li>
+    <li><strong>Skillpunkt auswählen</strong>Du siehst, was du vorher können solltest, was zum Thema gehört und was darauf aufbaut.</li>
+    <li><strong>Skill einschätzen</strong>Kompetenzen werden angezeigt mit einer Beispielfrage zum Feststellen.</li>
+    <li><strong>Nächste Mission</strong>Der Skillbaum zeigt dir, womit du dich als nächstes beschäftigen kannst.</li>
   </ol>
 
-  <h2 class="side-title">Außerdem ausprobieren</h2>
+  <h2 class="side-title">Außerdem zum Ausprobieren und Staunen</h2>
   <div class="side">
   <section class="world lab">
-    <div><div class="kicker">MaLa – Das Mathematik Labor</div><h2>Lass den Zufall los</h2><p>Interaktive Modelle und Experimente zu Daten und Zufall. Klasse 9 und 10 folgen demnächst.</p>
+    <div><div class="kicker">MaLa – Das Mathematik Labor</div><h2>Mache Stochastik erfahrbar</h2><p>Interaktive Modelle und Experimente zu Daten und Zufall.</p>
+      <a class="go" href="https://ichwillzocken.com/bildung/index.html">Ins Labor</a>
       <a class="go" href="https://ichwillzocken.com/bildung/jahrgang/Jg56.html">Klasse 5 &amp; 6</a>
       <a class="go" href="https://ichwillzocken.com/bildung/jahrgang/Jg78.html">Klasse 7 &amp; 8</a>
-      <a class="go" href="https://ichwillzocken.com/bildung/index.html">Ins Labor</a></div>
+    </div>
     <div class="play">
+      <p>Ein Vorgeschmack: Das Galton Brett:</p>
       <canvas id="galton" width="240" height="220" aria-label="Kleines Galtonbrett"></canvas>
       <button id="drop" type="button">20 Kugeln fallen lassen</button>
       <p id="balls" aria-live="polite">Wo landen die meisten?</p>
@@ -54,10 +56,11 @@
   </section>
 
   <section class="world paradox">
-    <div><div class="kicker">PARADOX</div><h2>Dein Bauch lügt</h2><p>Wenn das Bauchgefühl danebenliegt: Monty Hall, Spielerfehlschluss, Bayes und das Geburtstagsparadoxon.</p>
+    <div><div class="kicker">PARADOX</div><h2>Intuition schlägt manchmal fehl</h2><p>Das Bauchgefühl liegt oft dabeben. Manchmal weiß man gar nicht warum.</p>
       <a class="go" href="https://ichwillzocken.com/paradox/index.html">Zu den Paradoxa</a></div>
     <div class="play">
-      <p id="monty" aria-live="polite">Hinter einer Tür ist ein Gewinn. Wähle eine.</p>
+      <p>Ein Vorgeschmack: Das Monty Hall Problem:</p>
+      <p id="monty" aria-live="polite">Hinter einer Tür ist ein Gewinn. Wähle eine weise!</p>
       <div class="doors"><button type="button">1</button><button type="button">2</button><button type="button">3</button></div>
       <p id="score"></p>
       <button id="again" type="button" style="visibility:hidden">Neue Runde</button>
@@ -67,11 +70,11 @@
 </main>
 
 <dialog id="pop" class="quiz" aria-labelledby="q">
-    <div class="kicker">Bauchgefühl-Check</div>
+    <div class="kicker">Was denkst du?</div>
     <h2 id="q"></h2>
     <div id="opts"></div>
     <p id="why" aria-live="polite"></p>
-    <button id="close" type="button">Weiter zum Skillbaum</button>
+    <button id="close" type="button">Weiter zum Page</button>
     <a class="more" href="https://ichwillzocken.com/paradox/index.html">Mehr davon im PARADOX →</a>
 </dialog>
 
